@@ -7,7 +7,7 @@ from pathlib import Path
 import torch
 
 
-def measure_bandwidth(n_bytes: int, repeats: int = 10, device: str = "mps") -> float:
+def measure_bandwidth(n_bytes: int, repeats: int = 1000, device: str = "mps") -> float:
     if repeats < 2:
         raise ValueError("repeats must be >= 2 (the first run is discarded as warm-up)")
     
